@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Areas | MW Mason Construction, Inc.</title>
+  <meta name="description" content="MW Mason Construction serves Camarillo, Oxnard, Ventura, Thousand Oaks, Moorpark, Santa Paula, Port Hueneme, and Somis, CA. Based in Camarillo with a 15-mile service radius." />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .areas-section { padding: 96px 0; background: var(--white); }
+    .areas-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: start; }
+    .areas-intro h2 { font-size: 34px; font-weight: 800; color: var(--primary); margin-bottom: 16px; }
+    .areas-intro p { font-size: 15px; line-height: 1.8; color: var(--body-text); margin-bottom: 14px; }
+    .areas-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 32px; }
+    @media (max-width: 900px) { .areas-layout { grid-template-columns: 1fr; } }
+
+    .city-cards { padding: 96px 0; background: var(--light); }
+    .city-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2px; }
+    .city-card { background: var(--white); padding: 36px 28px; border-bottom: 3px solid transparent; transition: border-color 0.2s; }
+    .city-card:hover { border-bottom-color: var(--accent); }
+    .city-card h3 { font-size: 20px; font-weight: 800; color: var(--primary); margin-bottom: 6px; }
+    .city-card .dist { font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+    .city-card p { font-size: 14px; line-height: 1.7; color: var(--body-text); }
+    @media (max-width:1024px) { .city-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width:600px) { .city-grid { grid-template-columns: 1fr; } }
+
+    .faq-section { padding: 96px 0; background: var(--white); }
+    .faq-layout { display: grid; grid-template-columns: 1fr 1.4fr; gap: 72px; }
+    .faq-sidebar h2 { font-size: 30px; font-weight: 800; color: var(--primary); margin-bottom: 16px; line-height: 1.2; }
+    .faq-sidebar p { font-size: 15px; line-height: 1.8; color: var(--body-text); margin-bottom: 28px; }
+    .faq-list { list-style: none; display: flex; flex-direction: column; gap: 0; }
+    .faq-item { border-bottom: 1px solid var(--mid-gray); }
+    .faq-q { width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 18px 0; background: none; border: none; cursor: pointer; font-family: 'Montserrat', sans-serif; font-size: 14px; font-weight: 700; color: var(--primary); text-align: left; gap: 16px; transition: color 0.15s; }
+    .faq-q:hover { color: var(--accent); }
+    .faq-q svg { width: 18px; height: 18px; stroke: var(--accent); fill: none; stroke-width: 2; flex-shrink: 0; transition: transform 0.25s; }
+    .faq-q.open svg { transform: rotate(180deg); }
+    .faq-a { display: none; padding: 0 0 18px; font-size: 15px; line-height: 1.75; color: var(--body-text); }
+    .faq-a.open { display: block; }
+    @media (max-width: 900px) { .faq-layout { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<div class="announcement"><p>Serving Camarillo &amp; Ventura County &mdash; Free Estimates Available <a href="tel:+18059880800">(805) 988-0800</a></p></div>
+
+<nav>
+  <div class="container"><div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-badge"><span>MW</span></div><div class="logo-text"><strong>MW Mason Construction</strong><small>Camarillo, CA &bull; Ventura County</small></div></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="service-areas.html" class="active">Service Areas</a></li><li><a href="contact.html">Contact</a></li>
+      <li class="nav-phone"><a href="tel:+18059880800">(805) 988-0800</a></li><li class="nav-cta"><a href="contact.html">Free Estimate</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div></div>
+</nav>
+<div class="mobile-menu" id="mobileMenu"><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="service-areas.html">Service Areas</a></li><li><a href="contact.html">Contact</a></li><li><a href="contact.html">Free Estimate</a></li><li><a href="tel:+18059880800">(805) 988-0800</a></li></ul></div>
+
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Service Areas</span></div>
+    <h1>Service Areas</h1>
+    <p>Based in Camarillo, CA, we serve residential and commercial clients throughout a 15-mile radius across Ventura County.</p>
+  </div>
+</div>
+
+<!-- OVERVIEW -->
+<section class="areas-section">
+  <div class="container">
+    <div class="areas-layout">
+      <div class="areas-intro">
+        <span class="section-eyebrow">Where We Work</span>
+        <h2>Proudly Serving All of Ventura County</h2>
+        <div class="section-divider"></div>
+        <p>MW Mason Construction is headquartered at 350 Cortez Cir in Camarillo and serves clients within a 15-mile radius. That covers most of Ventura County's key communities, from coastal cities like Oxnard and Port Hueneme to inland areas like Moorpark and Thousand Oaks.</p>
+        <p>If you are unsure whether we cover your specific area, the quickest way to find out is to call us directly. We are happy to confirm coverage and schedule a free site visit at no obligation.</p>
+        <div style="margin-top:32px;display:flex;gap:14px;flex-wrap:wrap">
+          <a href="contact.html" class="btn btn-accent">Check Your Area</a>
+          <a href="tel:+18059880800" class="btn btn-outline">Call Us</a>
+        </div>
+        <div class="areas-grid">
+          <div class="area-tile">Camarillo</div><div class="area-tile">Oxnard</div>
+          <div class="area-tile">Ventura</div><div class="area-tile">Thousand Oaks</div>
+          <div class="area-tile">Moorpark</div><div class="area-tile">Santa Paula</div>
+          <div class="area-tile">Port Hueneme</div><div class="area-tile">Somis</div>
+        </div>
+      </div>
+      <div>
+        <img src="https://placehold.co/640x540/1B3A5C/D0D5DD?text=Ventura+County+Service+Map" alt="MW Mason Construction service area map" style="width:100%" />
+        <div style="background:var(--light);padding:20px;margin-top:2px">
+          <p style="font-size:13px;color:#888;font-family:'Montserrat',sans-serif;font-weight:600;letter-spacing:0.5px">Base: 350 Cortez Cir, Camarillo, CA 93012 &bull; Radius: ~15 miles</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CITY CARDS -->
+<section class="city-cards">
+  <div class="container">
+    <div class="section-header center">
+      <span class="section-eyebrow">Cities We Serve</span>
+      <h2>Coverage by City</h2>
+      <div class="section-divider center"></div>
+    </div>
+    <div class="city-grid">
+      <div class="city-card"><h3>Camarillo</h3><p class="dist">Home Base</p><p>Our headquarters. We serve all residential and commercial areas throughout Camarillo with the fastest response times in our service area.</p></div>
+      <div class="city-card"><h3>Oxnard</h3><p class="dist">~5–10 Miles West</p><p>Masonry, concrete, and general construction for Oxnard's residential neighborhoods and commercial properties throughout the city.</p></div>
+      <div class="city-card"><h3>Ventura</h3><p class="dist">~12–15 Miles NW</p><p>Serving the greater Ventura / San Buenaventura area for all construction and masonry needs, including coastal and hillside properties.</p></div>
+      <div class="city-card"><h3>Thousand Oaks</h3><p class="dist">~12–15 Miles SE</p><p>Residential and commercial construction projects throughout Thousand Oaks and the surrounding Conejo Valley communities.</p></div>
+      <div class="city-card"><h3>Moorpark</h3><p class="dist">~10–12 Miles East</p><p>Concrete foundations, retaining walls, masonry, and general contracting for Moorpark's growing residential and commercial sectors.</p></div>
+      <div class="city-card"><h3>Santa Paula</h3><p class="dist">~10–12 Miles North</p><p>Full-service construction and masonry throughout Santa Paula, including agricultural-adjacent properties and downtown commercial work.</p></div>
+      <div class="city-card"><h3>Port Hueneme</h3><p class="dist">~10–12 Miles SW</p><p>Residential masonry, concrete, and construction services for Port Hueneme homeowners and commercial property owners.</p></div>
+      <div class="city-card"><h3>Somis</h3><p class="dist">~5 Miles North</p><p>Rural and agricultural property construction in Somis, including retaining walls, concrete work, and general contracting.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="faq-layout">
+      <div class="faq-sidebar">
+        <span class="section-eyebrow">Common Questions</span>
+        <h2>Service Area FAQs</h2>
+        <div class="section-divider"></div>
+        <p>Questions about whether we serve your area or how we handle projects across Ventura County? We have answered the most common ones here.</p>
+        <div style="margin-top:24px"><a href="contact.html" class="btn btn-dark">Contact Us Directly</a></div>
+      </div>
+      <ul class="faq-list">
+        <li class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Do you serve areas outside your listed cities?<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-a">Possibly. Our listed cities fall within our standard 15-mile radius from Camarillo, but we evaluate projects outside that range on a case-by-case basis. Call us with your location and project details and we will let you know.</div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">How quickly can you come out for an estimate?<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-a">We typically schedule free estimates within 2 to 5 business days depending on current workload. For time-sensitive projects, call us directly at (805) 988-0800 and we will do our best to accommodate your timeline.</div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Are you available for commercial projects in Ventura County?<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-a">Yes. We take on both residential and light commercial construction projects throughout our service area. This includes tenant improvements, commercial block walls, concrete work, and general contracting for businesses across Ventura County.</div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Do you handle permit pulling for projects in different cities?<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-a">Yes. We are familiar with the permit processes across the cities we serve and handle pulling and coordination as part of the project. You do not need to navigate that yourself — we take care of it.</div>
+        </li>
+        <li class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Is there a travel fee for cities farther from Camarillo?<svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></button>
+          <div class="faq-a">For projects within our standard service area, there is no travel fee. For anything outside our usual radius, we will discuss any associated costs upfront during your free estimate. No surprises.</div>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container"><div class="cta-band-inner">
+    <div><h2>Serving Your Area? Let's Find Out.</h2><p>Call or send a message and we will confirm coverage and schedule a free site visit.</p></div>
+    <div class="cta-band-actions"><a href="contact.html" class="btn btn-white-outline">Request a Free Estimate</a><a href="tel:+18059880800" class="btn" style="background:white;color:var(--accent)">Call (805) 988-0800</a></div>
+  </div></div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="nav-logo"><div class="logo-badge"><span>MW</span></div><div class="logo-text"><strong style="color:white">MW Mason Construction</strong><small style="color:rgba(255,255,255,0.4)">Camarillo, CA</small></div></div><p class="footer-brand-text">Licensed and insured masonry and construction services throughout Camarillo and Ventura County.</p><div class="footer-phone"><a href="tel:+18059880800">(805) 988-0800</a></div><div class="footer-email"><a href="mailto:matthew@mwmason.com">matthew@mwmason.com</a></div></div>
+      <div class="footer-col"><h5>Services</h5><ul><li><a href="services.html">Masonry &amp; Block Work</a></li><li><a href="services.html">Concrete Foundations</a></li><li><a href="services.html">Retaining Walls</a></li><li><a href="services.html">Flatwork &amp; Driveways</a></li><li><a href="services.html">Stucco &amp; Finishes</a></li></ul></div>
+      <div class="footer-col"><h5>Service Areas</h5><ul><li><a href="service-areas.html">Camarillo</a></li><li><a href="service-areas.html">Oxnard</a></li><li><a href="service-areas.html">Ventura</a></li><li><a href="service-areas.html">Thousand Oaks</a></li><li><a href="service-areas.html">Moorpark</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul><li><a href="tel:+18059880800">(805) 988-0800</a></li><li><a href="mailto:matthew@mwmason.com">matthew@mwmason.com</a></li><li><a href="#">350 Cortez Cir</a></li><li><a href="#">Camarillo, CA 93012</a></li><li><a href="contact.html">Free Estimate</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 MW Mason Construction, Inc. All rights reserved.</p><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div></div>
+  </div>
+</footer>
+<script>
+  const h=document.getElementById('hamburger'),m=document.getElementById('mobileMenu');
+  h.addEventListener('click',()=>m.classList.toggle('open'));
+  m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>m.classList.remove('open')));
+  function toggleFaq(btn) {
+    const a = btn.nextElementSibling;
+    const isOpen = btn.classList.contains('open');
+    document.querySelectorAll('.faq-q').forEach(b=>b.classList.remove('open'));
+    document.querySelectorAll('.faq-a').forEach(d=>d.classList.remove('open'));
+    if (!isOpen) { btn.classList.add('open'); a.classList.add('open'); }
+  }
+</script>
+</body>
+</html>

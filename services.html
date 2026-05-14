@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Services | MW Mason Construction, Inc.</title>
+  <meta name="description" content="MW Mason Construction offers masonry, concrete foundations, retaining walls, flatwork, stucco, and general construction throughout Camarillo and Ventura County, CA." />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    .services-full { padding: 96px 0; background: var(--white); }
+    .service-block { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; align-items: center; margin-bottom: 80px; padding-bottom: 80px; border-bottom: 1px solid var(--mid-gray); }
+    .service-block:last-child { border-bottom: none; margin-bottom: 0; padding-bottom: 0; }
+    .service-block.reverse { direction: rtl; }
+    .service-block.reverse > * { direction: ltr; }
+    .service-img img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+    .service-img { position: relative; }
+    .service-tag { position: absolute; top: 0; left: 0; background: var(--accent); padding: 8px 16px; font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--white); }
+    .service-body h2 { font-size: 30px; font-weight: 800; color: var(--primary); margin-bottom: 14px; line-height: 1.2; }
+    .service-body p { font-size: 15px; line-height: 1.8; color: var(--body-text); margin-bottom: 12px; }
+    .service-body ul { list-style: none; margin: 20px 0 28px; display: flex; flex-direction: column; gap: 10px; }
+    .service-body ul li { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--body-text); }
+    .service-body ul li::before { content: ''; width: 8px; height: 8px; min-width: 8px; background: var(--accent); }
+    @media (max-width: 900px) { .service-block, .service-block.reverse { grid-template-columns: 1fr; direction: ltr; } }
+  </style>
+</head>
+<body>
+
+<div class="announcement"><p>Serving Camarillo &amp; Ventura County &mdash; Free Estimates Available <a href="tel:+18059880800">(805) 988-0800</a></p></div>
+
+<nav>
+  <div class="container"><div class="nav-inner">
+    <a href="index.html" class="nav-logo"><div class="logo-badge"><span>MW</span></div><div class="logo-text"><strong>MW Mason Construction</strong><small>Camarillo, CA &bull; Ventura County</small></div></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li><li><a href="services.html" class="active">Services</a></li><li><a href="about.html">About</a></li><li><a href="service-areas.html">Service Areas</a></li><li><a href="contact.html">Contact</a></li>
+      <li class="nav-phone"><a href="tel:+18059880800">(805) 988-0800</a></li><li class="nav-cta"><a href="contact.html">Free Estimate</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </div></div>
+</nav>
+<div class="mobile-menu" id="mobileMenu"><ul><li><a href="index.html">Home</a></li><li><a href="services.html">Services</a></li><li><a href="about.html">About</a></li><li><a href="service-areas.html">Service Areas</a></li><li><a href="contact.html">Contact</a></li><li><a href="contact.html">Free Estimate</a></li><li><a href="tel:+18059880800">(805) 988-0800</a></li></ul></div>
+
+<!-- PAGE HERO -->
+<div class="page-hero">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">Home</a><span class="sep">/</span><span>Services</span></div>
+    <h1>Our Construction Services</h1>
+    <p>From foundational masonry to full general contracting, every service we offer is backed by hands-on expertise and a commitment to doing the job right.</p>
+  </div>
+</div>
+
+<!-- SERVICES FULL DETAIL -->
+<section class="services-full">
+  <div class="container">
+
+    <div class="service-block">
+      <div class="service-img">
+        <img src="https://placehold.co/680x510/2a2420/3a3028?text=Masonry+%26+Block+Work" alt="Masonry and Block Work" />
+        <span class="service-tag">Masonry</span>
+      </div>
+      <div class="service-body">
+        <span class="section-eyebrow">Service 01</span>
+        <h2>Masonry &amp; Block Work</h2>
+        <div class="section-divider"></div>
+        <p>Expert brick, concrete block, and natural stone masonry for residential and commercial applications. Our masonry work is built for long-term durability and designed to complement the character of your property.</p>
+        <p>Whether you need a decorative exterior facade, a load-bearing block wall, or custom stonework, our crew brings the skill and attention to detail the job demands.</p>
+        <ul>
+          <li>Concrete block and brick walls</li>
+          <li>Natural and manufactured stone applications</li>
+          <li>Commercial and residential masonry structures</li>
+          <li>Decorative facades and veneer work</li>
+          <li>Repair and restoration of existing masonry</li>
+        </ul>
+        <a href="contact.html" class="btn btn-accent">Get a Free Estimate</a>
+      </div>
+    </div>
+
+    <div class="service-block reverse">
+      <div class="service-img">
+        <img src="https://placehold.co/680x510/1e1c1a/2e2a26?text=Concrete+Foundations" alt="Concrete Foundations" />
+        <span class="service-tag">Concrete</span>
+      </div>
+      <div class="service-body">
+        <span class="section-eyebrow">Service 02</span>
+        <h2>Concrete Foundations</h2>
+        <div class="section-divider"></div>
+        <p>Precision concrete work for slab foundations, structural footings, and full pours. Every foundation we build starts with proper site preparation, accurate forming, and concrete mixed and placed to meet California building codes.</p>
+        <p>We coordinate permits and inspections so you do not have to, keeping your project on schedule from the ground up.</p>
+        <ul>
+          <li>Residential and commercial slab foundations</li>
+          <li>Continuous and spread footings</li>
+          <li>Post-tension and conventional pours</li>
+          <li>Permit coordination and inspections</li>
+          <li>Foundation repair and reinforcement</li>
+        </ul>
+        <a href="contact.html" class="btn btn-accent">Get a Free Estimate</a>
+      </div>
+    </div>
+
+    <div class="service-block">
+      <div class="service-img">
+        <img src="https://placehold.co/680x510/222018/323028?text=Retaining+Walls" alt="Retaining Walls" />
+        <span class="service-tag">Retaining</span>
+      </div>
+      <div class="service-body">
+        <span class="section-eyebrow">Service 03</span>
+        <h2>Retaining Walls</h2>
+        <div class="section-divider"></div>
+        <p>Retaining walls that do their job structurally while holding up aesthetically. We design and build retaining walls for slopes, erosion control, and property line definition using masonry block, poured concrete, and natural stone.</p>
+        <p>Proper drainage design is built into every retaining wall project — a detail that protects your investment for decades.</p>
+        <ul>
+          <li>Masonry block and poured concrete walls</li>
+          <li>Natural stone and boulder retaining structures</li>
+          <li>Drainage system integration</li>
+          <li>Tiered and terraced wall systems</li>
+          <li>Residential hillside and commercial applications</li>
+        </ul>
+        <a href="contact.html" class="btn btn-accent">Get a Free Estimate</a>
+      </div>
+    </div>
+
+    <div class="service-block reverse">
+      <div class="service-img">
+        <img src="https://placehold.co/680x510/1a1816/2a2420?text=Flatwork+%26+Driveways" alt="Flatwork and Driveways" />
+        <span class="service-tag">Flatwork</span>
+      </div>
+      <div class="service-body">
+        <span class="section-eyebrow">Service 04</span>
+        <h2>Flatwork &amp; Driveways</h2>
+        <div class="section-divider"></div>
+        <p>Driveways, walkways, patios, and concrete flatwork finished to a professional standard. We offer both standard broom-finish concrete and decorative options including stamped concrete and exposed aggregate for clients who want additional visual appeal.</p>
+        <ul>
+          <li>Residential driveways and approach aprons</li>
+          <li>Sidewalks, walkways, and paths</li>
+          <li>Patios and outdoor living areas</li>
+          <li>Stamped and decorative concrete</li>
+          <li>Commercial parking lots and slabs</li>
+          <li>Concrete cutting and replacement</li>
+        </ul>
+        <a href="contact.html" class="btn btn-accent">Get a Free Estimate</a>
+      </div>
+    </div>
+
+    <div class="service-block">
+      <div class="service-img">
+        <img src="https://placehold.co/680x510/201e1c/302e2a?text=Stucco+%26+Finishes" alt="Stucco and Exterior Finishes" />
+        <span class="service-tag">Stucco</span>
+      </div>
+      <div class="service-body">
+        <span class="section-eyebrow">Service 05</span>
+        <h2>Stucco &amp; Exterior Finishes</h2>
+        <div class="section-divider"></div>
+        <p>Clean, durable stucco application for new construction and re-stucco projects. Southern California's climate demands exterior finishes that hold up to sun, wind, and moisture — our stucco work is properly prepared, properly applied, and built to last.</p>
+        <ul>
+          <li>New construction stucco application</li>
+          <li>Re-stucco and overlay on existing surfaces</li>
+          <li>Traditional three-coat and one-coat systems</li>
+          <li>Smooth, sand, and texture finishes</li>
+          <li>Color matching for repairs and patches</li>
+        </ul>
+        <a href="contact.html" class="btn btn-accent">Get a Free Estimate</a>
+      </div>
+    </div>
+
+    <div class="service-block reverse">
+      <div class="service-img">
+        <img src="https://placehold.co/680x510/1c1a18/2c2a28?text=General+Construction" alt="General Construction" />
+        <span class="service-tag">General</span>
+      </div>
+      <div class="service-body">
+        <span class="section-eyebrow">Service 06</span>
+        <h2>General Construction</h2>
+        <div class="section-divider"></div>
+        <p>Full-scope general contracting for residential and light commercial projects. We manage the build from initial planning through final walkthrough, coordinating subcontractors, permits, and inspections so you have a single point of accountability throughout.</p>
+        <ul>
+          <li>Residential additions and new builds</li>
+          <li>Light commercial construction and tenant improvements</li>
+          <li>Permit pulling and inspection coordination</li>
+          <li>Subcontractor management</li>
+          <li>Renovations and structural modifications</li>
+        </ul>
+        <a href="contact.html" class="btn btn-accent">Get a Free Estimate</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="container"><div class="cta-band-inner">
+    <div><h2>Not Sure Which Service You Need?</h2><p>Give us a call or send a message. We will walk through your project and recommend the right approach.</p></div>
+    <div class="cta-band-actions"><a href="contact.html" class="btn btn-white-outline">Contact Us</a><a href="tel:+18059880800" class="btn" style="background:white;color:var(--accent)">Call (805) 988-0800</a></div>
+  </div></div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div><div class="nav-logo"><div class="logo-badge"><span>MW</span></div><div class="logo-text"><strong style="color:white">MW Mason Construction</strong><small style="color:rgba(255,255,255,0.4)">Camarillo, CA</small></div></div><p class="footer-brand-text">Licensed and insured masonry and construction services throughout Camarillo and Ventura County.</p><div class="footer-phone"><a href="tel:+18059880800">(805) 988-0800</a></div><div class="footer-email"><a href="mailto:matthew@mwmason.com">matthew@mwmason.com</a></div></div>
+      <div class="footer-col"><h5>Services</h5><ul><li><a href="services.html">Masonry &amp; Block Work</a></li><li><a href="services.html">Concrete Foundations</a></li><li><a href="services.html">Retaining Walls</a></li><li><a href="services.html">Flatwork &amp; Driveways</a></li><li><a href="services.html">Stucco &amp; Finishes</a></li><li><a href="services.html">General Construction</a></li></ul></div>
+      <div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About Us</a></li><li><a href="service-areas.html">Service Areas</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.instagram.com/mwmasonconstruction" target="_blank">Instagram</a></li><li><a href="https://www.yelp.com/biz/mw-mason-construction-camarillo" target="_blank">Yelp</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul><li><a href="tel:+18059880800">(805) 988-0800</a></li><li><a href="mailto:matthew@mwmason.com">matthew@mwmason.com</a></li><li><a href="#">350 Cortez Cir</a></li><li><a href="#">Camarillo, CA 93012</a></li><li><a href="contact.html">Free Estimate</a></li></ul></div>
+    </div>
+    <div class="footer-bottom"><p>&copy; 2026 MW Mason Construction, Inc. All rights reserved.</p><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a></div></div>
+  </div>
+</footer>
+<script>const h=document.getElementById('hamburger'),m=document.getElementById('mobileMenu');h.addEventListener('click',()=>m.classList.toggle('open'));m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>m.classList.remove('open')));</script>
+</body>
+</html>

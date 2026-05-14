@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MW Mason Construction, Inc. | Camarillo, CA</title>
+  <meta name="description" content="MW Mason Construction provides expert masonry, concrete, and general construction throughout Camarillo and Ventura County, CA. Call (805) 988-0800 for a free estimate." />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* ── HOME-ONLY STYLES ── */
+    .hero { position: relative; height: 640px; background: url('https://placehold.co/1600x640/1a1816/252220?text=MW+Mason+Construction') center/cover no-repeat; display: flex; align-items: center; }
+    .hero-overlay { position: absolute; inset: 0; background: linear-gradient(105deg, rgba(20,18,16,0.9) 0%, rgba(20,18,16,0.6) 55%, rgba(20,18,16,0.25) 100%); }
+    .hero-content { position: relative; z-index: 2; max-width: 680px; }
+    .hero-tag { display: inline-block; padding: 6px 14px; background: var(--accent); font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; color: var(--white); margin-bottom: 22px; }
+    .hero-content h1 { font-size: 56px; font-weight: 800; color: var(--white); line-height: 1.06; margin-bottom: 22px; letter-spacing: -1px; }
+    .hero-content h1 em { font-style: normal; color: var(--accent); }
+    .hero-content p { font-size: 18px; color: rgba(255,255,255,0.78); line-height: 1.7; margin-bottom: 36px; max-width: 520px; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; }
+    .hero-trust { display: flex; gap: 28px; margin-top: 48px; padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.14); flex-wrap: wrap; }
+    .trust-item { display: flex; align-items: center; gap: 10px; }
+    .trust-item svg { width: 20px; height: 20px; stroke: var(--accent); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    .trust-item span { font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 600; color: rgba(255,255,255,0.75); letter-spacing: 0.5px; }
+
+    .area-strip { background: var(--primary); padding: 16px 0; }
+    .area-inner { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .area-label { font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--accent); margin-right: 6px; white-space: nowrap; }
+    .area-chip { background: rgba(255,255,255,0.08); padding: 5px 14px; font-size: 13px; font-weight: 500; color: rgba(255,255,255,0.8); white-space: nowrap; }
+
+    /* Why section */
+    .why-section { padding: 96px 0; background: var(--white); }
+    .why-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+    .why-image { position: relative; }
+    .why-image img { width: 100%; aspect-ratio: 4/3; object-fit: cover; }
+    .years-badge { position: absolute; bottom: -24px; right: -24px; width: 154px; height: 154px; background: var(--accent); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 16px; }
+    .years-badge strong { font-family: 'Montserrat', sans-serif; font-size: 40px; font-weight: 800; color: var(--white); line-height: 1; }
+    .years-badge span { font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: rgba(255,255,255,0.85); margin-top: 6px; }
+    .why-content h2 { font-size: 36px; font-weight: 800; color: var(--primary); line-height: 1.2; margin-bottom: 18px; }
+    .why-content > p { font-size: 16px; line-height: 1.8; color: var(--body-text); margin-bottom: 14px; }
+    @media (max-width: 900px) { .why-grid { grid-template-columns: 1fr; } .years-badge { display: none; } }
+
+    /* Services Preview */
+    .services-preview { padding: 96px 0; background: var(--light); }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
+    .service-card { background: var(--white); padding: 36px 28px; border-bottom: 3px solid transparent; transition: border-color 0.2s, box-shadow 0.2s; }
+    .service-card:hover { border-bottom-color: var(--accent); box-shadow: 0 6px 24px rgba(0,0,0,0.06); }
+    .svc-icon { width: 48px; height: 48px; background: var(--accent-lt); display: flex; align-items: center; justify-content: center; margin-bottom: 20px; }
+    .svc-icon svg { width: 26px; height: 26px; stroke: var(--accent); fill: none; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .service-card h3 { font-size: 18px; font-weight: 700; color: var(--primary); margin-bottom: 10px; }
+    .service-card p { font-size: 14px; line-height: 1.7; color: var(--body-text); }
+    .svc-link { display: inline-flex; align-items: center; gap: 6px; font-family: 'Montserrat', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--accent); margin-top: 16px; }
+    .view-all-row { text-align: center; margin-top: 40px; }
+    @media (max-width: 900px) { .services-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .services-grid { grid-template-columns: 1fr; } }
+
+    /* Testimonials */
+    .reviews-section { padding: 96px 0; background: var(--white); }
+    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+    .review-card { background: var(--light); padding: 32px; border-top: 3px solid var(--accent); }
+    .review-card blockquote { font-size: 15px; line-height: 1.75; color: var(--body-text); font-style: italic; margin-bottom: 22px; }
+    .reviewer { display: flex; align-items: center; gap: 12px; }
+    .rev-avatar { width: 40px; height: 40px; border-radius: 50%; background: var(--primary); display: flex; align-items: center; justify-content: center; font-family: 'Montserrat', sans-serif; font-weight: 700; font-size: 15px; color: var(--accent); flex-shrink: 0; }
+    .rev-info strong { display: block; font-size: 14px; font-weight: 700; color: var(--primary); }
+    .rev-info span { font-size: 12px; color: #888; }
+    @media (max-width: 900px) { .reviews-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<div class="announcement">
+  <p>Serving Camarillo &amp; Ventura County &mdash; Free Estimates Available <a href="tel:+18059880800">(805) 988-0800</a></p>
+</div>
+
+<nav>
+  <div class="container">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-badge"><span>MW</span></div>
+        <div class="logo-text">
+          <strong>MW Mason Construction</strong>
+          <small>Camarillo, CA &bull; Ventura County</small>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="service-areas.html">Service Areas</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li class="nav-phone"><a href="tel:+18059880800">(805) 988-0800</a></li>
+        <li class="nav-cta"><a href="contact.html">Free Estimate</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+    </div>
+  </div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+  <ul>
+    <li><a href="index.html">Home</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="service-areas.html">Service Areas</a></li>
+    <li><a href="contact.html">Contact</a></li>
+    <li><a href="contact.html">Free Estimate</a></li>
+    <li><a href="tel:+18059880800">(805) 988-0800</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="hero-content">
+      <span class="hero-tag">Camarillo, CA &bull; Ventura County</span>
+      <h1>Built <em>Right</em>.<br>Built to Last.</h1>
+      <p>MW Mason Construction brings hands-on craftsmanship to masonry, concrete, and general construction projects across Camarillo and Ventura County.</p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-accent">Get a Free Estimate</a>
+        <a href="tel:+18059880800" class="btn btn-white-outline">Call (805) 988-0800</a>
+      </div>
+      <div class="hero-trust">
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          <span>Licensed &amp; Insured</span>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Mon–Fri 8AM–5PM</span>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <span>5-Star Yelp Rated</span>
+        </div>
+        <div class="trust-item">
+          <svg viewBox="0 0 24 24"><rect x="1" y="4" width="22" height="16" rx="2" ry="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          <span>All Major Cards Accepted</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- AREA STRIP -->
+<div class="area-strip">
+  <div class="container">
+    <div class="area-inner">
+      <span class="area-label">We Serve:</span>
+      <span class="area-chip">Camarillo</span><span class="area-chip">Oxnard</span>
+      <span class="area-chip">Ventura</span><span class="area-chip">Thousand Oaks</span>
+      <span class="area-chip">Moorpark</span><span class="area-chip">Santa Paula</span>
+      <span class="area-chip">Port Hueneme</span><span class="area-chip">Somis</span>
+    </div>
+  </div>
+</div>
+
+<!-- WHY US -->
+<section class="why-section">
+  <div class="container">
+    <div class="why-grid">
+      <div class="why-image">
+        <img src="https://placehold.co/680x510/2a2420/3a3028?text=MW+Mason+Crew" alt="MW Mason Construction crew at work" />
+        <div class="years-badge"><strong>15+</strong><span>Years Serving Ventura County</span></div>
+      </div>
+      <div class="why-content">
+        <span class="section-eyebrow">Why MW Mason</span>
+        <h2>Quality You Can Count On, Every Single Project</h2>
+        <div class="section-divider"></div>
+        <p>Led by Matthew Mason, our team brings hands-on craftsmanship and a genuine commitment to quality to every project we take on. We know that construction is a significant investment, and we treat every job — large or small — with the attention it deserves.</p>
+        <p>We are a local Camarillo company. Our reputation is built entirely on word-of-mouth and the relationships we have built with clients across Ventura County who trust us to deliver.</p>
+        <ul class="check-list" style="margin-top:24px">
+          <li><div class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>Licensed and fully insured for all project types</li>
+          <li><div class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>Free estimates with no obligation</li>
+          <li><div class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>Transparent pricing — no hidden costs</li>
+          <li><div class="check-icon"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div>5-star rated on Yelp by real local clients</li>
+        </ul>
+        <div style="margin-top:32px"><a href="about.html" class="btn btn-dark">Learn About Us</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES PREVIEW -->
+<section class="services-preview">
+  <div class="container">
+    <div class="section-header center">
+      <span class="section-eyebrow">What We Do</span>
+      <h2>Our Construction Services</h2>
+      <div class="section-divider center"></div>
+      <p>From masonry and concrete to full general contracting, we handle projects of all scopes with the same standard of quality.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="15" rx="1"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg></div>
+        <h3>Masonry &amp; Block Work</h3>
+        <p>Expert brick, block, and stone masonry for walls, facades, and structural elements built to last.</p>
+        <a href="services.html" class="svc-link">Learn More &rarr;</a>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg></div>
+        <h3>Concrete Foundations</h3>
+        <p>Precision concrete slabs, footings, and structural pours engineered to code and built to last.</p>
+        <a href="services.html" class="svc-link">Learn More &rarr;</a>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+        <h3>Retaining Walls</h3>
+        <p>Functional and visually strong retaining walls for slope management and property structure.</p>
+        <a href="services.html" class="svc-link">Learn More &rarr;</a>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><line x1="2" y1="6" x2="22" y2="6"/><line x1="2" y1="18" x2="22" y2="18"/></svg></div>
+        <h3>Flatwork &amp; Driveways</h3>
+        <p>Driveways, walkways, and patios finished to a professional standard. Standard and decorative options available.</p>
+        <a href="services.html" class="svc-link">Learn More &rarr;</a>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+        <h3>Stucco &amp; Exterior Finishes</h3>
+        <p>Clean, durable stucco for new construction and re-stucco projects across Ventura County.</p>
+        <a href="services.html" class="svc-link">Learn More &rarr;</a>
+      </div>
+      <div class="service-card">
+        <div class="svc-icon"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg></div>
+        <h3>General Construction</h3>
+        <p>Full-scope contracting for residential and light commercial projects, from planning through final inspection.</p>
+        <a href="services.html" class="svc-link">Learn More &rarr;</a>
+      </div>
+    </div>
+    <div class="view-all-row"><a href="services.html" class="btn btn-outline">View All Services</a></div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<section class="cta-band">
+  <div class="container">
+    <div class="cta-band-inner">
+      <div>
+        <h2>Ready to Start Your Project?</h2>
+        <p>Get a free, no-obligation estimate. We respond within one business day.</p>
+      </div>
+      <div class="cta-band-actions">
+        <a href="contact.html" class="btn btn-white-outline">Request an Estimate</a>
+        <a href="tel:+18059880800" class="btn" style="background:white;color:var(--accent)">Call (805) 988-0800</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews-section">
+  <div class="container">
+    <div class="section-header center">
+      <span class="section-eyebrow">Client Reviews</span>
+      <h2>5-Star Rated on Yelp</h2>
+      <div class="section-divider center"></div>
+      <p>What our customers across Camarillo and Ventura County are saying.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <blockquote>"MW Mason did an outstanding job on our retaining wall. Matthew was communicative throughout, the crew was professional, and the work exceeded our expectations."</blockquote>
+        <div class="reviewer"><div class="rev-avatar">JR</div><div class="rev-info"><strong>J. Rodriguez</strong><span>Yelp &mdash; Camarillo</span></div></div>
+      </div>
+      <div class="review-card">
+        <div class="stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <blockquote>"Hired MW Mason for a concrete driveway and they delivered excellent work at a fair price. Clean, efficient, and respectful of our property. Highly recommend."</blockquote>
+        <div class="reviewer"><div class="rev-avatar">SK</div><div class="rev-info"><strong>S. Kim</strong><span>Yelp &mdash; Oxnard</span></div></div>
+      </div>
+      <div class="review-card">
+        <div class="stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div>
+        <blockquote>"Block wall built around our property with no issues from permit to finish. Pricing was transparent, timeline was accurate, and quality was exactly as promised."</blockquote>
+        <div class="reviewer"><div class="rev-avatar">TM</div><div class="rev-info"><strong>T. Mitchell</strong><span>Yelp &mdash; Ventura</span></div></div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:36px"><a href="https://www.yelp.com/biz/mw-mason-construction-camarillo#reviews" target="_blank" rel="noopener" class="btn btn-outline">Read All Yelp Reviews</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="nav-logo"><div class="logo-badge"><span>MW</span></div><div class="logo-text"><strong style="color:white">MW Mason Construction</strong><small style="color:rgba(255,255,255,0.4)">Camarillo, CA</small></div></div>
+        <p class="footer-brand-text">Licensed and insured masonry and construction services throughout Camarillo and Ventura County. Quality work, honest pricing, every time.</p>
+        <div class="footer-phone"><a href="tel:+18059880800">(805) 988-0800</a></div>
+        <div class="footer-email"><a href="mailto:matthew@mwmason.com">matthew@mwmason.com</a></div>
+      </div>
+      <div class="footer-col"><h5>Services</h5><ul><li><a href="services.html">Masonry &amp; Block Work</a></li><li><a href="services.html">Concrete Foundations</a></li><li><a href="services.html">Retaining Walls</a></li><li><a href="services.html">Flatwork &amp; Driveways</a></li><li><a href="services.html">Stucco &amp; Finishes</a></li><li><a href="services.html">General Construction</a></li></ul></div>
+      <div class="footer-col"><h5>Company</h5><ul><li><a href="about.html">About Us</a></li><li><a href="service-areas.html">Service Areas</a></li><li><a href="contact.html">Contact</a></li><li><a href="https://www.instagram.com/mwmasonconstruction" target="_blank">Instagram</a></li><li><a href="https://www.yelp.com/biz/mw-mason-construction-camarillo" target="_blank">Yelp</a></li></ul></div>
+      <div class="footer-col"><h5>Contact</h5><ul><li><a href="tel:+18059880800">(805) 988-0800</a></li><li><a href="mailto:matthew@mwmason.com">matthew@mwmason.com</a></li><li><a href="#">350 Cortez Cir</a></li><li><a href="#">Camarillo, CA 93012</a></li><li><a href="contact.html">Free Estimate</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 MW Mason Construction, Inc. All rights reserved. &bull; Camarillo, CA 93012</p>
+      <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms of Use</a><a href="https://www.mwmason.com" target="_blank">mwmason.com</a></div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const h = document.getElementById('hamburger'), m = document.getElementById('mobileMenu');
+  h.addEventListener('click', () => m.classList.toggle('open'));
+  m.querySelectorAll('a').forEach(a => a.addEventListener('click', () => m.classList.remove('open')));
+</script>
+</body>
+</html>
